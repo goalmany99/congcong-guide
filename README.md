@@ -28,7 +28,7 @@ WorkBuddy 会下载本仓库并把 `congcong-guide` 装进本机技能目录；�
 2. 把仓库内容装进本机技能目录，目标文件夹名必须是 `congcong-guide`。按宿主选择：
    - **WorkBuddy 桌面端**：`~/.workbuddy/skills/congcong-guide/`（目录不存在就创建）
    - **WorkBuddy / CodeBuddy CLI**：`~/.codebuddy/skills/congcong-guide/`
-   - 如果本机已有 `~/.agents/skills`，也可以放到 `~/.agents/skills/congcong-guide/`
+   - 本机同时存在这两个目录时，两份都装即可；不要写到无关客户端目录。
    - Windows 的 `~` 指 `%USERPROFILE%`，macOS / Linux 指 `$HOME`。
 3. 仅在更新本技能时替换 `congcong-guide` 这个目录；**不要删除或覆盖其他技能目录**。复制后移除目标目录里的 `.git`（如果有）。
 4. 也可以直接运行仓库根目录自带的 `install.bat`（Windows）或 `install.command`（macOS / Linux），它会把技能复制到本机已有的支持目录。
