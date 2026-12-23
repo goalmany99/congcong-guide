@@ -1,0 +1,26 @@
+{
+  "name": "congcong-guide",
+  "version": "1.0.0",
+  "description": "聪聪学堂学习向导：用一句家常话帮小学生按教材找同步课程、原页听读、分级故事或单元挑战，也能在对话里做简短随堂陪练与本次学习小结。",
+  "description_en": "A read-only study guide for Congcong School (a free primary-school learning site). Find textbook-matched lessons, reading passages, graded stories or unit challenges in everyday language, run short in-chat practice with hints, and summarize this session honestly. No account, no storage, no automated grading of the official site.",
+  "author": {
+    "name": "goalmany99",
+    "url": "https://github.com/goalmany99"
+  },
+  "repository": "https://github.com/goalmany99/congcong-guide",
+  "homepage": "https://d3nmsqi4n72idj.cloudfront.net/",
+  "license": "MIT",
+  "keywords": [
+    "小学",
+    "聪聪学堂",
+    "同步教材",
+    "找课",
+    "听读",
+    "故事",
+    "陪练",
+    "家长",
+    "primary-school",
+    "tutor",
+    "education"
+  ]
+}
