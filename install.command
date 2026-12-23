@@ -5,7 +5,7 @@ SRC="$(pwd)"
 NAME="congcong-guide"
 done_any=0
 
-for base in "$HOME/.workbuddy/skills" "$HOME/.codebuddy/skills" "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.codex/skills"; do
+for base in "$HOME/.workbuddy/skills" "$HOME/.codebuddy/skills" "$HOME/.agents/skills"; do
   if [ -d "$base" ]; then
     rm -rf "$base/$NAME"
     mkdir -p "$base/$NAME"

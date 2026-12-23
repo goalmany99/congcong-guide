@@ -5,7 +5,7 @@ set "SRC=%~dp0"
 set "NAME=congcong-guide"
 set "DONE=0"
 
-for %%B in ("%USERPROFILE%\.workbuddy\skills" "%USERPROFILE%\.codebuddy\skills" "%USERPROFILE%\.agents\skills" "%USERPROFILE%\.claude\skills" "%USERPROFILE%\.codex\skills") do (
+for %%B in ("%USERPROFILE%\.workbuddy\skills" "%USERPROFILE%\.codebuddy\skills" "%USERPROFILE%\.agents\skills") do (
   if exist "%%~B" (
     if exist "%%~B\%NAME%" rmdir /s /q "%%~B\%NAME%"
     xcopy "%SRC%" "%%~B\%NAME%\" /e /i /q /y >nul
